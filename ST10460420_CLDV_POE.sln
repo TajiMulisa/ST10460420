@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CLDV_POE_ST10460420", "CLDV_POE_ST10460420.csproj", "{7C9D17BB-5BBE-4E00-8ADA-9247431FD7A7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C9D17BB-5BBE-4E00-8ADA-9247431FD7A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C9D17BB-5BBE-4E00-8ADA-9247431FD7A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C9D17BB-5BBE-4E00-8ADA-9247431FD7A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C9D17BB-5BBE-4E00-8ADA-9247431FD7A7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {178D1422-EE01-4704-ABC5-8699D87E22E9}
+	EndGlobalSection
+EndGlobal
